@@ -1,0 +1,25 @@
+body{
+    
+    background-color:#1c351e;}
+
+
+h1 {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+    font-size: 48px;       
+    font-weight: 700;     
+    color: #fdfdfd;     
+    line-height: 1.15;    
+    text-align: left;      
+    margin-bottom: 16px; 
+padding-top: 180px;
+padding-left: 130px;
+}
+p {
+    
+    color:#fdfdfd ;
+ padding-left: 130px;
+}
+
+.botao-suporte{ 
+    padding-left: 130;
+ }
