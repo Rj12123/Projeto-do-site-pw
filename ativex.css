@@ -1,4 +1,8 @@
-
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 .barracima{
 display: flex;
     align-items: center;
@@ -127,12 +131,12 @@ width: 60px;
 
 .palalado h3 {
     margin: 0;
-    font-size: 17px;
+    font-size: 30px;
     color:white;
 }
 .palalado p {
         margin: 0;
-    font-size: 14px;
+    font-size: 18px;
     max-width: 450px;
     color: white;
     line-height: 1.4;
