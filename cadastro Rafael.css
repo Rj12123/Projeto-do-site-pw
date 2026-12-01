@@ -1,0 +1,124 @@
+style.css
+100%
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+body {
+  background-color: #1c351e;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 0px;
+}
+main {
+width: 100%;
+  max-width: 400px;
+}
+.login{
+    background-color: white;
+     padding-bottom:100px;
+     padding-top:90px;
+     padding-left: 50px;
+      padding-right: 50px;
+     border-radius: 16px;
+     align-items:center;
+     justify-content: center;
+     margin-top: 150px;
+     margin-bottom: 200px;
+}
+.h2{
+}
+.icone {
+  width: 140px;
+  height: 140px;
+  background-color: #e0e7ff;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 auto;
+
+}
+  .cabeca {
+  width: 60px;
+  height: 60px;
+  background-color:black;
+  
+  }
+.corpo {
+  width: 100px;
+  height: 60px;
+  background-color:black;
+  
+}
+h2 {
+  font-size: 22px;
+   margin-bottom: 25px;
+}
+form input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 15px;
+}
+form input::placeholder {
+  color: black;
+}
+form button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+}
+form button:active {
+  transform: scale(0.98);
+}
+.barracima{
+  width: 100%;
+align-items:center;
+justify-content:space-between;
+padding-top:10px;
+padding-bottom:10px;
+background-color:rgb(255, 255, 255);
+display:flex;
+border: 1px solid black;
+gap:650px;
+}
+.pesquisa  {
+    border:none;
+   display:flex; 
+   align-items:center;
+   gap:0;
+}
+.pesquisa input{
+    border:1px solid black;
+    border-radius: 15px 0 0 15px;
+    margin:0;
+    padding-top:5px;
+    padding-bottom:5px;
+    box-shadow:-2px 2px grey;
+    width:160px;
+    border-right:none;
+    font-size:15px;
+    padding-left:10px;
+    
+}
+    
+.pesquisa button{
+  background-color:white;
+    border:1px solid black;
+    border-radius: 0px 15px 15px 0px;
+    border-left:none;
+    cursor:pointer;
+    margin:0;
+    margin-left:-2px;
+    padding-top:6px;
+    padding-bottom:4px;
+}
+.atividade select{
+    border:none;
+    align-items:left;
+    font-size:20px;
+}
