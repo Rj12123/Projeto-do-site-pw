@@ -158,3 +158,10 @@ width: 60px;
     font-weight:bold;
     align-self: flex-end;
 }
+.feito {
+    cursor: pointer;
+    border: 1px solid #1c351e;
+    background-color: #29a947;
+    padding: 10px 15px;
+    border-radius: 20px;
+}

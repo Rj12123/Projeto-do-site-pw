@@ -1,5 +1,76 @@
-style.css
-100%
+
+.barracima{
+display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px 25px;
+    gap: 30px;
+background-color: #EFE8DE;
+display:flex;
+border: 1px solid black;
+gap:650px;
+    background-image: url('pranta.avif');
+    background-size: cover;
+    background-position:center;
+}
+    .barracima img {
+width: 60px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 10px;
+    }
+.pesquisa  {
+    border:none;
+   display:flex; 
+   align-items:center;
+   gap:0;
+}
+.pesquisa input{
+    border:1px solid black;
+    border-radius: 15px 0 0 15px;
+    margin:0;
+    padding:10px 15px;
+    background-color: #1c351e;
+    color: white;
+    font-size: 15px;
+    width:160px;
+    border-right:none;
+    BACKGROUND-COLOR: #1c511e;
+    
+}
+    
+.pesquisa button{
+   justify-content:center;
+   align-items:center;
+   display:flex;
+    background-color:#1c511e;
+    border:1px solid black;
+    border-radius: 0px 15px 15px 0px;
+    margin:0;
+    padding:10px 15px;
+    border-left:none;
+    cursor:pointer;
+    margin-left:-2px;
+    transition: 0.5s;
+}
+.pesquisa input::placeholder{
+    color:#c4d0c0
+}
+.pesquisa button:hover{
+    background-color:#9ac76a;
+}
+.pesquisa placeholder{
+    color:white;
+}
+.atividade select{
+    background-color: #1c351e;
+    color: white;
+    border: 1px solid #567d47;
+    border-radius: 10px;
+    align-items:left;
+    font-size:20px;
+}   
 * {
   margin: 0;
   padding: 0;
@@ -74,51 +145,4 @@ form button {
 }
 form button:active {
   transform: scale(0.98);
-}
-.barracima{
-  width: 100%;
-align-items:center;
-justify-content:space-between;
-padding-top:10px;
-padding-bottom:10px;
-background-color:rgb(255, 255, 255);
-display:flex;
-border: 1px solid black;
-gap:650px;
-}
-.pesquisa  {
-    border:none;
-   display:flex; 
-   align-items:center;
-   gap:0;
-}
-.pesquisa input{
-    border:1px solid black;
-    border-radius: 15px 0 0 15px;
-    margin:0;
-    padding-top:5px;
-    padding-bottom:5px;
-    box-shadow:-2px 2px grey;
-    width:160px;
-    border-right:none;
-    font-size:15px;
-    padding-left:10px;
-    
-}
-    
-.pesquisa button{
-  background-color:white;
-    border:1px solid black;
-    border-radius: 0px 15px 15px 0px;
-    border-left:none;
-    cursor:pointer;
-    margin:0;
-    margin-left:-2px;
-    padding-top:6px;
-    padding-bottom:4px;
-}
-.atividade select{
-    border:none;
-    align-items:left;
-    font-size:20px;
 }
