@@ -1,0 +1,172 @@
+/* CONFIGURAÇÃO GERAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f8ee;
+    color: #23452e;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* CABEÇALHO */
+header {
+    background: #17472e;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #a9d77b;
+}
+
+/* PESQUISA */
+header form {
+    display: flex;
+    gap: 5px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 20px;
+    background: #287a43;
+    color: white;
+    cursor: pointer;
+}
+
+/* BANNER */
+.banner {
+    padding: 75px 8%;
+    background:
+        linear-gradient(90deg, #f1f8ee 10%, #f1f8eeaa 50%, #17472e22),
+        url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1400&q=80");
+    background-size: cover;
+    background-position: center;
+}
+
+.banner h2 {
+    font-size: 40px;
+    color: #17472e;
+}
+
+.banner p {
+    font-size: 18px;
+    max-width: 500px;
+}
+
+/* SEÇÕES */
+section {
+    padding: 30px 6%;
+}
+
+section h2 {
+    color: #287a43;
+}
+
+/* CARTÕES */
+.cartoes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.cartao {
+    flex: 1 1 220px;
+    max-width: 300px;
+    background: white;
+    border: 1px solid #d8e5d5;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 15px;
+}
+
+.cartao img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.cartao h3,
+.cartao p {
+    margin: 12px;
+}
+
+.cartao h3 {
+    color: #17472e;
+}
+
+/* LIÇÕES */
+li {
+    margin: 10px 0;
+}
+
+/* RODAPÉ */
+footer {
+    background: #17472e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* CELULARES */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    header form {
+        width: 100%;
+    }
+
+    header input {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .banner {
+        padding: 45px 20px;
+    }
+
+    .banner h2 {
+        font-size: 30px;
+    }
+
+    .cartao {
+        max-width: 100%;
+    }
+}
