@@ -66,14 +66,51 @@ width: 60px;
 .pesquisa placeholder{
     color:white;
 }
-.atividade select{
-    background-color: #1c351e;
-    color: white;
-    border: 1px solid #567d47;
-    border-radius: 10px;
-    align-items:left;
-    font-size:20px;
-}   
+.menu-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+
+.botao-menu {
+  background-color: #1c3b2b; 
+  color: white;
+  padding: 10px 16px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+
+.opcoes-menu {
+  display: none;
+  position: absolute;
+  background-color: #1c3b2b;
+  min-width: 200px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.3);
+  z-index: 1;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+
+.opcoes-menu a {
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  font-size: 15px;
+}
+
+
+.opcoes-menu a:hover {
+  background-color: #2e5e45;
+}
+
+
+.menu-dropdown:hover .opcoes-menu {
+  display: block;
+}
 .titulo h1 {
     color:black;
 
