@@ -1,0 +1,57 @@
+body {
+    background-color: #1c351e;
+    color: #fdfdfd;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.pagina {
+    width: 900px;
+    margin: 70px auto;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 40px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 44px;
+    margin: 0 0 15px 0;
+}
+
+.botao {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    border: 1px solid #fdfdfd;
+    border-radius: 4px;
+    color: #fdfdfd;
+    text-decoration: none;
+}
+
+.botao:hover {
+    background-color: #294d2c;
+}
+
+.contato {
+    padding-left: 30px;
+    min-width: 260px;
+}
+
+.link {
+    color: #fdfdfd;
+    text-decoration: none;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+.perguntas p {
+    margin: 18px 0;
+    line-height: 1.5;
+}
