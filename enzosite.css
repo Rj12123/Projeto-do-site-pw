@@ -1,36 +1,79 @@
 /* CONFIGURAÇÃO GERAL */
+.barracima{
+display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px 25px;
+    gap: 30px;
+background-color: #EFE8DE;
+border: 1px solid black;
+    background-image: url('pranta2.jpg');
+    background-size: cover;
+    background-position:center;
+}
+    .barracima img {
+width: 60px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 10px;
+    }
+.pesquisa  {
+    border:none;
+   display:flex; 
+   align-items:center;
+   gap:0;
+}
+.pesquisa input{
+    border:1px solid black;
+    border-radius: 15px 0 0 15px;
+    margin:0;
+    padding:10px 15px;
+    background-color: #1c351e;
+    color: white;
+    font-size: 15px;
+    width:160px;
+    border-right:none;
+    BACKGROUND-COLOR: #1c511e;
+    
+}
+    
+.pesquisa button{
+   justify-content:center;
+   align-items:center;
+   display:flex;
+    background-color:#1c511e;
+    border:1px solid black;
+    border-radius: 0px 15px 15px 0px;
+    margin:0;
+    padding:10px 15px;
+    border-left:none;
+    cursor:pointer;
+    margin-left:-2px;
+    transition: 0.5s;
+}
+.pesquisa input::placeholder{
+    color:#c4d0c0
+}
+.pesquisa button:hover{
+    background-color:#9ac76a;
+}
+.pesquisa placeholder{
+    color:white;
+}
+.atividade select{
+    background-color: #1c351e;
+    color: white;
+    border: 1px solid #567d47;
+    border-radius: 10px;
+    align-items:left;
+    font-size:20px;
+}   
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     background: #f1f8ee;
     color: #23452e;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-/* CABEÇALHO */
-header {
-    background: #17472e;
-    color: white;
-    padding: 15px 5%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-header h1 {
-    margin: 0;
-    font-size: 28px;
-}
-
-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 18px;
 }
 
 nav a {
