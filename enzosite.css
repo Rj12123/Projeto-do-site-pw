@@ -164,8 +164,7 @@ section h2 {
     object-fit: cover;
 }
 
-.cartao h3,
-.cartao p {
+.cartao h3, .cartao p {
     margin: 12px;
 }
 
