@@ -12,7 +12,7 @@ display: flex;
     gap: 30px;
 background-color: #EFE8DE;
 border: 1px solid black;
-    background-image: url('pranta.avif');
+    background-image: url('pranta2.jpg');
     background-size: cover;
     background-position:center;
 }
@@ -74,7 +74,7 @@ width: 60px;
     font-size:20px;
 }   
 .titulo h1 {
-    color:white;
+    color:black;
 
 }
 .conteudo-principal {
@@ -85,7 +85,7 @@ width: 60px;
     padding: 20px;
     gap: 20px;
     background-color:#1c351e;
-    background-image: url('pranta.jpg');
+    background-image: url('wpp.jpg');
     background-size: cover;
     background-position:center;
 }
@@ -151,14 +151,21 @@ width: 60px;
     background-color:#347500;
     padding: 5px 12px;
     border-radius: 20px;
+    cursor: default;
 }
 .bloco-rapidas {
     flex: 1;
      width: 40%;
 }
 .pontos-lado {
-    font-weight:bold;
-    align-self: flex-end;
+    font-size: 0.85rem;
+    color: white;
+    margin-top: 3px;
+    border: 1px solid #29a947;
+    background-color:#347500;
+    padding: 5px 12px;
+    border-radius: 20px;
+    cursor:default;
 }
 .feito {
     cursor: pointer;
